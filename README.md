@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/USERNAME/REPO/main/assets/banner.svg" alt="Mall Customer Segmentation" width="100%"/>
+<img src="https://raw.githubusercontent.com/USERNAME/REPO/main/assets/banner.svg" alt="banner.svg" width="100%"/>
 
 <br/>
 
@@ -50,7 +50,7 @@ A mall wants to stop marketing to "everyone". This project uses **clustering** o
 ## 🔄 Pipeline
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/USERNAME/REPO/main/assets/pipeline.svg" alt="Project pipeline" width="100%"/>
+<img src="https://raw.githubusercontent.com/USERNAME/REPO/main/assets/pipeline.svg" alt="pipeline.svg" width="100%"/>
 </div>
 
 ## 📊 Dataset
@@ -75,7 +75,7 @@ A mall wants to stop marketing to "everyone". This project uses **clustering** o
 ## 📐 Choosing k
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/USERNAME/REPO/main/assets/model_selection.svg" alt="Elbow method and silhouette score" width="100%"/>
+<img src="https://raw.githubusercontent.com/USERNAME/REPO/main/assets/model_selection.svg" alt="model_selection.svg" width="100%"/>
 </div>
 
 The elbow could be read as k = 4, but the **silhouette score peaks at k = 5 (0.555)** versus 0.494 for k = 4, which settles it. The dendrogram of the hierarchical model agrees: cutting the longest gap (≈ 4.4 → 9.5) crosses 5 branches.
@@ -85,13 +85,13 @@ The elbow could be read as k = 4, but the **silhouette score peaks at k = 5 (0.5
 Watch the algorithm start from random centroids, assign points, and move the centroids until it converges.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/USERNAME/REPO/main/assets/kmeans_animation.gif" alt="K-Means convergence animation" width="70%"/>
+<img src="https://raw.githubusercontent.com/USERNAME/REPO/main/assets/kmeans_animation.gif" alt="kmeans_animation.gif" width="70%"/>
 </div>
 
 ## 🧩 The 5 Segments
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/USERNAME/REPO/main/assets/clusters.svg" alt="Animated customer segments scatter plot" width="100%"/>
+<img src="https://raw.githubusercontent.com/USERNAME/REPO/main/assets/clusters.svg" alt="clusters.svg" width="100%"/>
 </div>
 
 | Segment | Customers | Avg Age | Avg Income (k$) | Avg Spending |
@@ -105,7 +105,7 @@ Watch the algorithm start from random centroids, assign points, and move the cen
 ## ⚖️ Algorithm Comparison
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/USERNAME/REPO/main/assets/metrics.svg" alt="Algorithm comparison metrics" width="100%"/>
+<img src="https://raw.githubusercontent.com/USERNAME/REPO/main/assets/metrics.svg" alt="metrics.svg" width="100%"/>
 </div>
 
 | Algorithm | Clusters | Silhouette ↑ | Davies-Bouldin ↓ | Calinski-Harabasz ↑ |
@@ -162,12 +162,8 @@ mall-customer-segmentation/
 
 ---
 👨‍💻 Author
-<div align="center">
-
+<div align="left">
 Mahesh Lohar
-
-GitHub
-
 </div>
 
 <div align="center">
