@@ -1,7 +1,6 @@
 <div align="center">
-  
-<img src="banner.svg" alt="Mall Customer Segmentation" width="100%"/>
 
+<img src="banner.svg" alt="Mall Customer Segmentation" width="100%"/>
 
 <br/>
 
@@ -15,7 +14,9 @@
 <br/>
 An end-to-end **unsupervised learning** project that groups 200 mall shoppers into 5 actionable segments.
 
-[📓 Notebook](Mall_Customer_Segmentation.ipynb) · [📂 Dataset](Mall_Customers.csv) · [🚀 Quick Start](#-quick-start) · [💡 Insights](#-business-insights)
+👨‍💻 **Author: Mahesh Lohar**
+
+[📓 Notebook](Mall_Customer_Segmentation.ipynb) · [📂 Dataset](Mall_Customers.csv) · [🚀 Quick Start](#-quick-start) · [🎥 Video](#-video-explanation) · [💡 Insights](#-business-insights)
 
 </div>
 
@@ -24,6 +25,7 @@ An end-to-end **unsupervised learning** project that groups 200 mall shoppers in
 ## 📌 Table of Contents
 
 - [Overview](#-overview)
+- [Video Explanation](#-video-explanation)
 - [Pipeline](#-pipeline)
 - [Dataset](#-dataset)
 - [Exploratory Data Analysis](#-exploratory-data-analysis)
@@ -34,6 +36,7 @@ An end-to-end **unsupervised learning** project that groups 200 mall shoppers in
 - [Business Insights](#-business-insights)
 - [Quick Start](#-quick-start)
 - [Project Structure](#-project-structure)
+- [Author](#-author)
 
 ---
 
@@ -48,10 +51,30 @@ A mall wants to stop marketing to "everyone". This project uses **clustering** o
 | **Features used** | Annual Income, Spending Score (scaled) |
 | **Result** | 5 segments · Silhouette = **0.555** |
 
+## 🎥 Video Explanation
+
+<div align="center">
+
+<!--
+  VIDEO LINK OPTION
+  Jab video ready ho jaye:
+  1. Neeche wali "Coming Soon" line delete karo
+  2. Uske neeche wali line se comment ke start aur end ke tags hata do
+  3. VIDEO_LINK ki jagah apna YouTube / Drive link paste karo
+-->
+
+![Video Coming Soon](https://img.shields.io/badge/▶_Video_Explanation-Coming_Soon-lightgrey?style=for-the-badge&logo=youtube&logoColor=white)
+
+<!-- [![Watch the video](https://img.shields.io/badge/▶_Watch_Video_Explanation-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](VIDEO_LINK) -->
+
+*Full walkthrough of the project, code and results.*
+
+</div>
+
 ## 🔄 Pipeline
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/USERNAME/REPO/main/assets/pipeline.svg" alt="pipeline.svg" width="100%"/>
+<img src="pipeline.svg" alt="Project pipeline" width="100%"/>
 </div>
 
 ## 📊 Dataset
@@ -76,7 +99,7 @@ A mall wants to stop marketing to "everyone". This project uses **clustering** o
 ## 📐 Choosing k
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/USERNAME/REPO/main/assets/model_selection.svg" alt="model_selection.svg" width="100%"/>
+<img src="model_selection.svg" alt="Elbow method and silhouette score" width="100%"/>
 </div>
 
 The elbow could be read as k = 4, but the **silhouette score peaks at k = 5 (0.555)** versus 0.494 for k = 4, which settles it. The dendrogram of the hierarchical model agrees: cutting the longest gap (≈ 4.4 → 9.5) crosses 5 branches.
@@ -86,13 +109,13 @@ The elbow could be read as k = 4, but the **silhouette score peaks at k = 5 (0.5
 Watch the algorithm start from random centroids, assign points, and move the centroids until it converges.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/USERNAME/REPO/main/assets/kmeans_animation.gif" alt="kmeans_animation.gif" width="70%"/>
+<img src="kmeans_animation.gif" alt="K-Means convergence animation" width="70%"/>
 </div>
 
 ## 🧩 The 5 Segments
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/USERNAME/REPO/main/assets/clusters.svg" alt="clusters.svg" width="100%"/>
+<img src="clusters.svg" alt="Animated customer segments scatter plot" width="100%"/>
 </div>
 
 | Segment | Customers | Avg Age | Avg Income (k$) | Avg Spending |
@@ -106,7 +129,7 @@ Watch the algorithm start from random centroids, assign points, and move the cen
 ## ⚖️ Algorithm Comparison
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/USERNAME/REPO/main/assets/metrics.svg" alt="metrics.svg" width="100%"/>
+<img src="metrics.svg" alt="Algorithm comparison metrics" width="100%"/>
 </div>
 
 | Algorithm | Clusters | Silhouette ↑ | Davies-Bouldin ↓ | Calinski-Harabasz ↑ |
@@ -161,13 +184,21 @@ mall-customer-segmentation/
 
 `Python` · `Pandas` · `NumPy` · `Matplotlib` · `Seaborn` · `scikit-learn` · `SciPy`
 
----
-👨‍💻 Author
-<div align="left">
-Mahesh Lohar
-</div>
+## 👨‍💻 Author
 
 <div align="center">
+
+**Mahesh Lohar**
+
+<!-- [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME) -->
+
+</div>
+
+---
+
+<div align="center">
+
+Made with ❤️ by **Mahesh Lohar**
 
 ⭐ **If you found this useful, give the repo a star!** ⭐
 
