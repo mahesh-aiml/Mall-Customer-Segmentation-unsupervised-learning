@@ -14,8 +14,6 @@
 <br/>
 An end-to-end **unsupervised learning** project that groups 200 mall shoppers into 5 actionable segments.
 
-👨‍💻 **Author: Mahesh Lohar**
-
 [📓 Notebook](Mall_Customer_Segmentation.ipynb) · [📂 Dataset](Mall_Customers.csv) · [🚀 Quick Start](#-quick-start) · [🎥 Video](#-video-explanation) · [💡 Insights](#-business-insights)
 
 </div>
