@@ -161,6 +161,14 @@ mall-customer-segmentation/
 `Python` · `Pandas` · `NumPy` · `Matplotlib` · `Seaborn` · `scikit-learn` · `SciPy`
 
 ---
+👨‍💻 Author
+<div align="center">
+
+Mahesh Lohar
+
+GitHub
+
+</div>
 
 <div align="center">
 
