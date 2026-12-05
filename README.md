@@ -50,7 +50,7 @@ A mall wants to stop marketing to "everyone". This project uses **clustering** o
 ## 🔄 Pipeline
 
 <div align="center">
-<img src="assets/pipeline.svg" alt="Project pipeline" width="100%"/>
+<img src="pipeline.svg" alt="Project pipeline" width="100%"/>
 </div>
 
 ## 📊 Dataset
