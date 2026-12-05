@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<defs><style>.bar{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:grow 1.3s cubic-bezier(.2,.9,.3,1) forwards}
+@keyframes grow{to{transform:scaleX(1)}}.v{opacity:0;animation:f .6s ease forwards}@keyframes f{to{opacity:1}}</style></defs>
+<rect width="900" height="330" rx="16" fill="#0d1117"/>
+<text x="450.0" y="34" text-anchor="middle" fill="#fff" font-size="20" font-weight="700">Algorithm Comparison</text>
+<text x="25" y="75" fill="#c9d1d9" font-size="15" font-weight="600">Silhouette ↑</text>
+<text x="25" y="107" fill="#8b949e" font-size="12">K-Means</text>
+<rect x="25" y="115" width="240" height="18" rx="9" fill="#21262d"/>
+<rect class="bar" x="25" y="115" width="133" height="18" rx="9" fill="#FFD166" style="animation-delay:0.30s"/>
+<text class="v" x="265" y="107" text-anchor="end" fill="#fff" font-size="13" font-weight="700" style="animation-delay:1.30s">0.555</text>
+<text x="25" y="177" fill="#8b949e" font-size="12">Hierarchical</text>
+<rect x="25" y="185" width="240" height="18" rx="9" fill="#21262d"/>
+<rect class="bar" x="25" y="185" width="133" height="18" rx="9" fill="#4CC9F0" style="animation-delay:0.45s"/>
+<text class="v" x="265" y="177" text-anchor="end" fill="#fff" font-size="13" font-weight="700" style="animation-delay:1.45s">0.554</text>
+<text x="25" y="247" fill="#8b949e" font-size="12">DBSCAN</text>
+<rect x="25" y="255" width="240" height="18" rx="9" fill="#21262d"/>
+<rect class="bar" x="25" y="255" width="115" height="18" rx="9" fill="#EF476F" style="animation-delay:0.60s"/>
+<text class="v" x="265" y="247" text-anchor="end" fill="#fff" font-size="13" font-weight="700" style="animation-delay:1.60s">0.478</text>
+<text x="305" y="75" fill="#c9d1d9" font-size="15" font-weight="600">Davies-Bouldin ↓</text>
+<text x="305" y="107" fill="#8b949e" font-size="12">K-Means</text>
+<rect x="305" y="115" width="240" height="18" rx="9" fill="#21262d"/>
+<rect class="bar" x="305" y="115" width="172" height="18" rx="9" fill="#FFD166" style="animation-delay:0.55s"/>
+<text class="v" x="545" y="107" text-anchor="end" fill="#fff" font-size="13" font-weight="700" style="animation-delay:1.55s">0.572</text>
+<text x="305" y="177" fill="#8b949e" font-size="12">Hierarchical</text>
+<rect x="305" y="185" width="240" height="18" rx="9" fill="#21262d"/>
+<rect class="bar" x="305" y="185" width="173" height="18" rx="9" fill="#4CC9F0" style="animation-delay:0.70s"/>
+<text class="v" x="545" y="177" text-anchor="end" fill="#fff" font-size="13" font-weight="700" style="animation-delay:1.70s">0.578</text>
+<text x="305" y="247" fill="#8b949e" font-size="12">DBSCAN</text>
+<rect x="305" y="255" width="240" height="18" rx="9" fill="#21262d"/>
+<rect class="bar" x="305" y="255" width="177" height="18" rx="9" fill="#EF476F" style="animation-delay:0.85s"/>
+<text class="v" x="545" y="247" text-anchor="end" fill="#fff" font-size="13" font-weight="700" style="animation-delay:1.85s">0.591</text>
+<text x="585" y="75" fill="#c9d1d9" font-size="15" font-weight="600">Calinski-Harabasz ↑</text>
+<text x="585" y="107" fill="#8b949e" font-size="12">K-Means</text>
+<rect x="585" y="115" width="240" height="18" rx="9" fill="#21262d"/>
+<rect class="bar" x="585" y="115" width="230" height="18" rx="9" fill="#FFD166" style="animation-delay:0.80s"/>
+<text class="v" x="825" y="107" text-anchor="end" fill="#fff" font-size="13" font-weight="700" style="animation-delay:1.80s">248.7</text>
+<text x="585" y="177" fill="#8b949e" font-size="12">Hierarchical</text>
+<rect x="585" y="185" width="240" height="18" rx="9" fill="#21262d"/>
+<rect class="bar" x="585" y="185" width="226" height="18" rx="9" fill="#4CC9F0" style="animation-delay:0.95s"/>
+<text class="v" x="825" y="177" text-anchor="end" fill="#fff" font-size="13" font-weight="700" style="animation-delay:1.95s">244.4</text>
+<text x="585" y="247" fill="#8b949e" font-size="12">DBSCAN</text>
+<rect x="585" y="255" width="240" height="18" rx="9" fill="#21262d"/>
+<rect class="bar" x="585" y="255" width="136" height="18" rx="9" fill="#EF476F" style="animation-delay:1.10s"/>
+<text class="v" x="825" y="247" text-anchor="end" fill="#fff" font-size="13" font-weight="700" style="animation-delay:2.10s">146.9</text>
+</svg>
