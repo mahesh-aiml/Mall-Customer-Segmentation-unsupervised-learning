@@ -62,7 +62,7 @@ A mall wants to stop marketing to "everyone". This project uses **clustering** o
 -->
 
 
-[Watch the video](https://img.shields.io/badge/▶_Watch_Video_Explanation-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](VIDEO_LINK) --> https://drive.google.com/file/d/1Plgg_eXk2zw-yFbOtdy5dtzqTmlmkPmA/view?usp=drive_link
+[Watch the video](https://img.shields.io/badge/▶_Watch_Video_Explanation-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](VIDEO_LINK) -->[ https://drive.google.com/file/d/1Plgg_eXk2zw-yFbOtdy5dtzqTmlmkPmA/view?usp=drive_link](https://drive.google.com/file/d/1Plgg_eXk2zw-yFbOtdy5dtzqTmlmkPmA/view?usp=sharing)
 
 *Full walkthrough of the project, code and results.*
 
